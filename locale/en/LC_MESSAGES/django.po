@@ -1,0 +1,49 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-28 07:08+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: users/serializers.py:30
+msgid "email_in_use"
+msgstr "Email is already in use."
+
+#: users/serializers.py:37
+msgid "invalid_phone_number"
+msgstr "Invalid phone number."
+
+#: users/serializers.py:39
+msgid "invalid_phone_number_format"
+msgstr "Invalid phone number format."
+
+#: users/serializers.py:42
+msgid "phone_in_use"
+msgstr "Phone number is already in use."
+
+#: users/serializers.py:58
+msgid "ensure_valid_password"
+msgstr ""
+"Password must be 8+ chars with uppercase, lowercase, number, and special "
+"character."
+
+#: users/serializers.py:65
+msgid "passwords_do_not_match"
+msgstr "Passwords do not match."
+
+#: users/serializers.py:70
+msgid "terms_not_confirmed"
+msgstr "You must accept the terms and conditions."

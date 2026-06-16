@@ -1,0 +1,52 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-28 07:09+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: users/serializers.py:30
+msgid "email_in_use"
+msgstr "Email đã được sử dụng."
+
+#: users/serializers.py:37
+msgid "invalid_phone_number"
+msgstr "Số điện thoại không hợp lệ."
+
+#: users/serializers.py:39
+msgid "invalid_phone_number_format"
+msgstr "Định dạng số điện thoại không hợp lệ."
+
+#: users/serializers.py:42
+msgid "phone_in_use"
+msgstr "Số điện thoại đã được sử dụng."
+
+#: users/serializers.py:58
+msgid "ensure_valid_password"
+msgstr ""
+"Mật khẩu phải có ít nhất 8 ký tự, bao gồm chữ hoa, chữ thường, chữ số và ký "
+"tự đặc biệt."
+
+#: users/serializers.py:65
+msgid "passwords_do_not_match"
+msgstr "Mật khẩu không khớp."
+
+#: users/serializers.py:70
+msgid "terms_not_confirmed"
+msgstr "Bạn phải đồng ý với điều khoản và điều kiện."
+
+msgid "No active account found with the given credentials"
+msgstr "Tài khoản không tồn tại hoặc thông tin đăng nhập không đúng."

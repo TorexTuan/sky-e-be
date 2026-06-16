@@ -11,3 +11,5 @@ gunicorn==21.2.0
 drf-yasg==1.21.7
 setuptools==80.9.0
 django-celery-beat
+phonenumbers>=8.13
+djangorestframework-camel-case
